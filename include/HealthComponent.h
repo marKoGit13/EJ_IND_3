@@ -1,32 +1,18 @@
-// 📂 include/HealthComponent.h (NUEVO - PREGUNTA 1)
+// 📂 include/HealthComponent.h (MODIFICADO)
+// ¡Debemos QUITAR la lógica del 'update' de aquí!
+
 #pragma once
 #include "Component.h"
 
-/**
- * @struct HealthComponent
- * @brief Almacena la vida (HP) de una entidad y gestiona la invencibilidad.
- */
 struct HealthComponent : public Component {
     int hp;
     int maxHp;
-    float invincibilityTimer; // Temporizador para evitar daño múltiple
+    float invincibilityTimer;
 
-    HealthComponent(int h = 3)
-        : hp(h), maxHp(h), invincibilityTimer(0.0f) {}
+    HealthComponent(int h = 3); // Solo dejamos la declaración
 
-    /**
-     * @brief Actualiza el temporizador de invencibilidad.
-     */
-    void update(float dt) override {
-        if (invincibilityTimer > 0.0f) {
-            invincibilityTimer -= dt;
-            if (invincibilityTimer < 0.0f) {
-                invincibilityTimer = 0.0f;
-            }
-        }
-    }
+    // Declaramos el update, pero la implementación va en el .cpp
+    void update(float dt) override; 
 
-    bool isInvincible() const {
-        return invincibilityTimer > 0.0f;
-    }
+    bool isInvincible() const;
 };

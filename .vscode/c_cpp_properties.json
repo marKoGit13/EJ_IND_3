@@ -16,10 +16,10 @@
                 "UNICODE",
                 "_UNICODE"
             ],
-            "compilerPath": "C:\\Users\\USUARIO\\OneDrive\\Escritorio\\VSCode-v3\\w64devkit\\bin\\g++.exe",
+            "compilerPath": "C:\\MinGW\\bin\\gcc.exe",
             "cStandard": "c17",
-            "cppStandard": "gnu++20", 
-            "intelliSenseMode": "windows-gcc-x64" 
+            "cppStandard": "gnu++17",
+            "intelliSenseMode": "windows-gcc-x86"
         }
     ],
     "version": 4
